@@ -6,7 +6,7 @@ function Hero() {
         <section id="home" className="hero">
             <div className="hero-text">
                 <h1>
-                    Hi, I'm <span>Satyams</span>
+                    Hi, I'm <span>Satyam</span>
                 </h1>
                 <h3>React Developer | Front End Developer | Backend Developer</h3>
 
